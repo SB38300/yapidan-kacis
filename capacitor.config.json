@@ -1,0 +1,6 @@
+{
+  "appId": "com.oyun.yapidankacis",
+  "appName": "Yapıdan Kaçış",
+  "webDir": ".",
+  "bundledWebRuntime": false
+}
